@@ -5,7 +5,7 @@ name = "SimpleX"
 description.en = "Messaging platform operating without user identifiers"
 description.fr = "Plate-forme de messagerie fonctionnant sans identifiants d'utilisateurs"
 
-version = "6.4.4~ynh1"
+version = "6.5.1~ynh1"
 
 maintainers = []
 
@@ -37,19 +37,19 @@ ram.runtime = "50M"
  [resources.sources]
 
    [resources.sources.main]
-   amd64.url = "https://github.com/YunoHost-Apps/simplex_ynh/releases/download/v6.4.4/smp-server_amd64"
-   amd64.sha256 = "23530e843cb792b5e5eccf2fc3fc714fca51ea2128f6e0b9d4624ffff44cc553"
-   arm64.url = "https://github.com/YunoHost-Apps/simplex_ynh/releases/download/v6.4.4/smp-server_arm64"
-   arm64.sha256 = "a5c5091b823e828058e9c91477b7f1400b281e4dd789b9efd2aaafeeb97315f4"
+   amd64.url = "https://github.com/YunoHost-Apps/simplex_ynh/releases/download/v6.5.1/smp-server_amd64"
+   amd64.sha256 = "11b6c847f3a7e45c8a692f71f88990ca6b7a640408aef411e499409e6a3006bc"
+   arm64.url = "https://github.com/YunoHost-Apps/simplex_ynh/releases/download/v6.5.1/smp-server_arm64"
+   arm64.sha256 = "09fc83b05368c058f6ea0b8173ceeba63161aea7f1fef02f43e562c5d17b4d12"
    in_subdir = false
    extract = false
    rename = "smp-server"
 
    [resources.sources.xftp]
-   amd64.url = "https://github.com/YunoHost-Apps/simplex_ynh/releases/download/v6.4.4/xftp-server_amd64"
-   amd64.sha256 = "4e46962db87589fdde70ad5553786875db9a1d8136f539fc2f45ee2ffde788a7"
-   arm64.url = "https://github.com/YunoHost-Apps/simplex_ynh/releases/download/v6.4.4/xftp-server_arm64"
-   arm64.sha256 = "9e7daaa8ccdf64421ae435140b667bc8f2025829225c8ce426402bc089b77c40"
+   amd64.url = "https://github.com/YunoHost-Apps/simplex_ynh/releases/download/v6.5.1/xftp-server_amd64"
+   amd64.sha256 = "7e5c0da90a582b80f264ac7c18a653335b26409863ca61d4adfea3d2fdaeef0e"
+   arm64.url = "https://github.com/YunoHost-Apps/simplex_ynh/releases/download/v6.5.1/xftp-server_arm64"
+   arm64.sha256 = "84af3873e19f89803170c7ab722cd5823dc632a97952fc4a423402298e3cc820"
    in_subdir = false
    extract = false
    rename = "xftp-server"
