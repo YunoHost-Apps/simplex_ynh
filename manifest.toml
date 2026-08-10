@@ -55,8 +55,14 @@ ram.runtime = "50M"
    rename = "xftp-server"
 
     [resources.ports]
+    # 5223 is the SMP protocol default: clients assume it when a server address
+    # carries no explicit port, and the install does not pass a port to
+    # `smp-server init`, so the daemon uses 5223 regardless of what is booked.
+    # Marked fixed so a collision fails at provisioning instead of installing an
+    # app whose firewall port and listening port disagree.
     main.default = 5223
     main.exposed = "TCP"
+    main.fixed = true
     xftp.default = 5224
     xftp.exposed = "TCP"
 
